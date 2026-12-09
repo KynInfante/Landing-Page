@@ -1,0 +1,19 @@
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.header, .body, .footer {
+    display: flex;
+}
+
+
+.header {
+  height: 72px;
+  background: darkmagenta;
+  color: white;
+  font-weight: bold;
+  padding-left: 32px;
+  align-items: center;
+}
