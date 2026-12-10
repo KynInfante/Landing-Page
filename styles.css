@@ -8,10 +8,9 @@ body {
     display: flex;
 }
 
-
 .header {
   height: 72px;
-  background: darkmagenta;
+  background: darkslateblue;
   color: white;
   font-weight: bold;
   padding-left: 32px;
