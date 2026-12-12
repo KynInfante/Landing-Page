@@ -6,7 +6,7 @@ body {
   flex-direction: column;
 }
 
-.header, .headlinks, .body, .footer, .intro, .illustrations, .illustrations1, .illustrations2, .outro {
+.header, .headlinks, .body, .footer, .intro, .illustrations, .illustrations1, .illustrations2, .quote, .outro {
     display: flex;
 }
 
@@ -72,6 +72,14 @@ body {
   /* flex-direction: column; */
 }
 
+.quote {
+  padding: 0 128px;
+  background-color: lightgray;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
 .outro {
   justify-content: center;
   align-items: center;
@@ -80,7 +88,7 @@ body {
 .footer {
   justify-content: center;
   align-items: center;
-  background-color: grey;
+  background-color: #1F2937;
   height: 64px;
   color: white;
 }
@@ -89,4 +97,18 @@ a {
   text-decoration: none;
   list-style-type: none;
   color: white;
+}
+
+button {
+  background-color: rgb(47, 196, 255);
+  color: white;
+  padding: 8px 24px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.design {
+  border: 3px solid skyblue;
+  border-radius: 16px;
 }
