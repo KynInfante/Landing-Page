@@ -99,8 +99,10 @@ body {
   justify-content: center;
   align-items: center;
   box-shadow: 2px 4px 16px grey;
+  background-color: #3882F6;
+  color: #F9FAF8;
   margin: 30px auto;
-
+  gap: 48px;
   height: 150px;
   width: 900px;
   border-radius: 16px;
@@ -110,6 +112,7 @@ body {
 .outro-alignment{
   display: flex;
   flex-direction: column;
+  width: 500px;
 }
 
 .footer {
@@ -127,7 +130,9 @@ a {
 }
 
 button {
-  background-color: rgb(47, 196, 255, 0.877);
+  font-weight: 900;
+  font-size: large;
+  background-color: #3882F6;
   color: white;
   padding: 8px 24px;
   border: none;
@@ -135,7 +140,16 @@ button {
   cursor: pointer;
 }
 
-.design {
+.outro-button {
+  border: 2px solid #F9FAF8;
+}
+
+h2 {
+  margin: 0;
+  padding: 0;
+}
+
+.img-design {
   border: 3px solid skyblue;
   border-radius: 16px;
 }
